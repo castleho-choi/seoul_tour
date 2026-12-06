@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>12/19 혜화 나들이 코스</title>
+<meta property="og:type" content="website">
+<meta property="og:title" content="12/19 혜화 나들이 코스">
+<meta property="og:description" content="페르시안궁전 → 창경궁·대온실 → 대학로 카페 → 낙산공원 → 백제정육점 | 일정·지도·교통편">
+<meta property="og:url" content="https://YOUR_ID.github.io/seoul_tour/">
+<meta property="og:image" content="https://YOUR_ID.github.io/seoul_tour/thumb.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="description" content="12/19(토) 페르시안궁전 → 창경궁·대온실 → 대학로 카페 → 낙산공원 → 백제정육점. 일정, 지도, 교통편">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Black+Han+Sans&family=Gowun+Dodum&display=swap" rel="stylesheet">
+<style>
+/* VOICE: 친구들끼리 보는 다정하고 또렷한 하루 안내
+   IDEA: 궁궐 입장권처럼 생긴 하루 일정표
+   PICTURE: 큰 시간 숫자가 걸린 세로 일정 + 도보 동선 띠
+   COLOUR/TYPE: 단청 적색 띠, 송록 보조, 금빛 강조 / Black Han Sans + Gowun Dodum
+   LAYOUT: 상단 티켓 헤더 → 동선 → 일정 → 체크리스트 → 단톡 복사 */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#141513);--ink:light-dark(#1b1a18,#f1eee8);--mut:light-dark(#5e5a54,#b5afa5);--red:light-dark(#a3262a,#c8443f);--pine:light-dark(#1d4a3c,#7fbfa4);--gold:#e3a823;--line:light-dark(#e6e1d8,#33332f);--card:light-dark(#faf8f4,#1d1e1b)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "Gowun Dodum",system-ui,sans-serif;overflow-x:clip}
+h1,h2,.t{font-family:"Black Han Sans",sans-serif;font-weight:400;line-height:1.05;text-wrap:balance}
+.band{padding:clamp(28px,4vw,56px) max(5vw,16px)}.wrap{max-width:860px;margin:0 auto}
+a{color:inherit}.small{font-size:13px;color:var(--mut)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.hero{background:var(--red);color:#fff8ef}
+.hero h1{font-size:clamp(34px,7vw,52px);margin:6px 0 10px}
+.hero .meta{display:flex;flex-wrap:wrap;gap:8px 18px;font-size:16px}
+.hero .meta b{color:var(--gold);font-weight:400}
+.stub{margin-top:22px;border-top:2px dashed rgba(255,248,239,.5);padding-top:16px;display:flex;flex-wrap:wrap;gap:10px}
+.chip{background:rgba(0,0,0,.18);border-radius:999px;padding:6px 14px;font-size:15px;white-space:nowrap}
+</style>
+<header class="band hero"><div class="wrap">
+  <div>2026년 12월 19일 토요일</div>
+  <h1>혜화 한 바퀴: 커리 → 궁궐 → 온실 → 성곽 → 육회</h1>
+</div></header>
+
+<style>
+.route{background:var(--card);border-bottom:1px solid var(--line)}
+.route h2{font-size:26px;margin:0 0 14px}
+.fig{position:relative;height:150px}.fig svg{position:absolute;inset:0;width:100%;height:100%}
+</style>
+<section class="band route"><div class="wrap">
+  <h2>동선 한눈에</h2>
+  <div class="fig"><svg id="map" aria-label="북쪽 혜화에서 남쪽 종로5가로 내려오는 동선"></svg></div>
+  <p class="small">혜화(북) → 창경궁(서) → 대학로·낙산(동) → 흥인지문·종로5가(남). 마지막에 성곽길을 따라 내려오면 저녁 식당까지 자연스럽게 이어집니다.</p>
+</div></section>
+
+<style>
+.plan h2{font-size:30px;margin:0 0 6px}
+.stop{display:grid;grid-template-columns:96px minmax(0,1fr);gap:0 18px;padding:22px 0;border-bottom:1px solid var(--line)}
+.time{font-family:"Black Han Sans",sans-serif;font-size:30px;color:var(--red);white-space:nowrap;line-height:1}
+.time small{display:block;font-family:"Gowun Dodum";font-size:13px;color:var(--mut);margin-top:6px}
+.stop h3{font-size:22px;margin:0 0 4px;font-family:"Black Han Sans";font-weight:400}
+.tag{display:inline-block;font-size:13px;border:1px solid var(--pine);color:var(--pine);border-radius:6px;padding:1px 8px;margin-right:6px}
+.stop ul{margin:8px 0 10px;padding-left:18px}.stop li{margin:3px 0}
+.btn{display:inline-flex;align-items:center;min-height:44px;padding:0 16px;border-radius:10px;background:var(--pine);color:#fff;text-decoration:none;font-size:15px;margin:4px 8px 0 0;border:0;cursor:pointer;font-family:inherit}
+.btn:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.btn.ghost{background:transparent;color:var(--pine);border:1.5px solid var(--pine)}
+.move{margin:0 0 0 114px;padding:14px 16px;font-size:14px;background:var(--card);border-left:3px dashed var(--red);border-bottom:1px solid var(--line)}
+.move.first{margin-top:14px}
+.mvh{font-family:"Black Han Sans";font-size:15px;color:var(--red);margin-bottom:4px}
+.mvr{display:grid;grid-template-columns:72px minmax(0,1fr);gap:8px;padding:3px 0;color:var(--ink)}
+.mode{font-size:12px;text-align:center;border-radius:6px;padding:2px 0;background:var(--pine);color:#fff;height:fit-content;white-space:nowrap}
+.mode.bus{background:var(--gold);color:#1b1a18}
+.rbtn{min-height:38px;font-size:13px;padding:0 12px;margin-top:8px}
+.opts{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:10px;margin-top:8px}
+.opt{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 14px}
+.opt b{font-size:17px}
+.links{display:flex;flex-wrap:wrap;gap:0 2px;margin-top:6px}.links .btn{min-height:40px;padding:0 12px;font-size:14px}
+.opt .links .btn{min-height:36px;padding:0 10px;font-size:13px}
+.sub{margin-top:12px;padding-top:10px;border-top:1px dashed var(--line)}.sub b{font-size:16px}
+@media(max-width:600px){.stop{grid-template-columns:1fr}.time{margin-bottom:8px}.time small{display:inline;margin-left:8px}.move{margin-left:0}.mvr{grid-template-columns:64px minmax(0,1fr)}}
+</style>
+<section class="band plan"><div class="wrap">
+  <h2>타임라인</h2>
+  <p class="small">시간은 권장안이에요. 카페와 놀거리는 후보 중 그날 골라도 됩니다.</p>
+  <div id="stops"></div>
+</div></section>
+
+<style>footer{padding:20px max(5vw,16px) 40px}</style>
+<footer class="small"><div class="wrap">영업시간·요금은 2026년 12월 초 온라인 정보 기준입니다. 출발 전 네이버 지도에서 당일 영업 여부를 한 번 더 확인해 주세요.</div></footer>
+
+<script>
+{
+const E=encodeURIComponent;
+const nm=q=>'https://map.naver.com/p/search/'+E(q);
+const km=q=>'https://map.kakao.com/?q='+E(q);
+const bl=q=>'https://search.naver.com/search.naver?where=blog&query='+E(q+' 후기');
+const L=(q,info=[])=>`<div class="links">
+  <a class="btn" href="${nm(q)}" target="_blank" rel="noopener">네이버 지도</a>
+  <a class="btn ghost" href="${km(q)}" target="_blank" rel="noopener">카카오맵</a>
+  <a class="btn ghost" href="${bl(q)}" target="_blank" rel="noopener">블로그 후기</a>
+  ${info.map(i=>`<a class="btn ghost" href="${i[1]}" target="_blank" rel="noopener">${i[0]}</a>`).join('')}</div>`;
+const S=[
+ {t:'11:30',d:'약 80분',n:'집결 + 점심 · 페르시안궁전 혜화점',tags:['여기서 바로 모여요','인도·이란 요리','예약 가능'],
+  li:['서울 종로구 성균관로6길 9 (혜화역 4번 출구 도보 약 10분)','대표 메뉴 통닭커리정식, 케밥, 버터 난. 커리 맵기 조절 가능, 비건 메뉴 있음','토요일 점심엔 줄이 생기니 11:30 전에 도착 추천 · 문의 02-763-6050'],q:'페르시안궁전 혜화',
+  info:[['공식 홈페이지','http://www.persianpalace.com'],['메뉴·영업 정보','https://www.ktriptips.com/eng/food/398458']],
+  mv:{w:'약 15–20분 · 성균관로를 내려와 혜화역 4번 출구 앞 → 창경궁로 따라 남쪽으로 약 300m 가면 정문 홍화문',t:'거리가 짧아 걷는 게 더 빨라요. 버스를 탄다면 혜화역 쪽에서 타서 \'창경궁.서울대학교병원\' 정류장 하차',r:['페르시안궁전 혜화','창경궁 홍화문']}},
+ {t:'13:20',d:'약 2시간',n:'창경궁 + 대온실',tags:['화–일 개방','월요일 휴궁'],
+  li:['홍화문 → 옥천교 → 명정전 → 통명전 → 춘당지 → 대온실 순서로 돌면 동선이 깔끔해요','대온실은 1909년에 지은 국내 첫 서양식 온실. 겨울에도 안은 따뜻하고 초록초록','입장 1,000원 (만 24세 이하·만 65세 이상·한복 착용 무료) · 창경궁 주차장은 2026년 말까지 운영 중단'],q:'창경궁',
+  info:[['창경궁 관람 정보','https://info.koreacharts.com/tour/126511/contents.html'],['대온실 관람 정보','https://info.koreacharts.com/tour/1605036/contents.html']],
+  mv:{w:'약 15분 · 홍화문으로 나와 창경궁로 북쪽 → 혜화역 사거리 건너 대학로 (학림다방은 혜화역 3번 출구 바로 앞)',t:'버스 1–2정거장 거리라 도보 추천. 지하철은 해당 없음',r:['창경궁 홍화문','학림다방']}},
+ {t:'15:30',d:'약 1시간',n:'카페 · 대학로에서 하나 고르기',tags:['후보 3곳'],
+  opts:[['학림다방','대학로 119 2층 · 10:00–23:00 · 1956년부터 이어진 레트로 다방, 크림치즈케이크','학림다방 대학로',[['상세 정보','https://www.ktriptips.com/kor/food/2389009']]],['카페 키이로','창경궁로26길 41-3 · 테린느·몽블랑 디저트 맛집 (영업시간 방문 전 확인)','카페 키이로 혜화',[['리뷰 모음','https://polle.com/place/4D2aLx/%EC%B9%B4%ED%8E%98%20%ED%82%A4%EC%9D%B4%EB%A1%9C']]],['에이라운드','창경궁로 263 · 스페셜티 로스터리, 회전계단 2층 창가','에이라운드 혜화',[['리뷰 모음','https://polle.com/place/3EBNm6/%EC%97%90%EC%9D%B4%20%EB%9D%BC%EC%9A%B4%EB%93%9C']]]],
+  mv:{w:'약 10–15분 · 혜화역 2번 출구 → 마로니에공원 → 이화벽화마을 골목 오르막 → 낙산공원',t:'오르막이 힘들면 마을버스 종로03 (종점이 낙산공원). 다만 혜화역 쪽에서는 바로 타기 어려워 대학로 쪽에선 도보가 편해요',r:['혜화역 2번 출구','낙산공원']}},
+ {t:'16:40',d:'약 1시간',n:'놀거리 · 낙산공원 & 이화벽화마을',tags:['일몰 약 17:15','무료'],
+  li:['이화마을 골목 구경 → 낙산공원 성곽에서 서울 시내 노을 감상','해 지면 성곽길을 따라 흥인지문(동대문) 쪽으로 내려오면 저녁 식당까지 바로','추우면 플랜 B: 대학로 소극장 연극·방탈출, 아르코미술관 (실내)'],q:'낙산공원',
+  extra:[['이화벽화마을','이화벽화마을'],['흥인지문','흥인지문']],
+  mv:{w:'약 25분 · 낙산 성곽길 따라 하산 → 흥인지문(동대문) → 종로 서쪽으로 효제동 골목',t:'마을버스 종로03: 낙산공원(종점)에서 탑승 → \'효제초교.연동교회\' 또는 \'종로5가역.중부교육지원청\' 하차 후 도보 몇 분',r:['낙산공원','백제정육점 종로']}},
+ {t:'18:00',d:'~20:00',n:'저녁 · 백제정육점',tags:['토 17:00–22:00','일요일 휴무'],
+  li:['서울 종로구 종로35길 34 (종로5가역·동대문역 약 400m)','시그니처: 차돌박이 + 반쯤 언 육회를 싸 먹는 조합, 마무리 육회비빔밥','라스트오더 21:00 · 주차 불가 · 토요일 웨이팅 대비 17:40 즈음 도착 추천'],q:'백제정육점 종로',
+  info:[['영업시간 정보','https://autoreserve.com/en/restaurants/dHLcoo2EVycxcQD4cPgz'],['리뷰 모음','https://polle.com/place/16s1hJ/%EB%B0%B1%EC%A0%9C%EC%A0%95%EC%9C%A1%EC%A0%90']]}
+];
+const rt=(a,b)=>'https://search.naver.com/search.naver?query='+E(a+'에서 '+b+' 가는길');
+const MV=m=>`<div class="move"><div class="mvh">이동</div>
+  <div class="mvr"><span class="mode">도보</span><span>${m.w}</span></div>
+  <div class="mvr"><span class="mode bus">대중교통</span><span>${m.t}</span></div>
+  <a class="btn ghost rbtn" href="${rt(m.r[0],m.r[1])}" target="_blank" rel="noopener">${m.r[0]} → ${m.r[1]} 길찾기</a></div>`;
+const ARR={w:'혜화역 4번 출구에서 성균관대 방향으로 약 10분 · 주소 종로구 성균관로6길 9',t:'지하철 4호선 혜화역 4번 출구 / 버스는 \'혜화역(마로니에공원)\' 정류장 하차 (102·104·106·107·140·143·150·160·100·301·2112 등) 후 도보',r:['혜화역 4번 출구','페르시안궁전 혜화']};
+const HOME={w:'백제정육점에서 종로5가역·동대문역 모두 약 400m',t:'1호선 종로5가역 또는 1·4호선 동대문역에서 각자 귀가 (막차 시간은 각자 확인)',r:['백제정육점 종로','종로5가역']};
+document.getElementById('stops').innerHTML=`<div class="move first"><div class="mvh">11:30 페르시안궁전 혜화점으로 각자 오는 길</div>
+  <div class="mvr"><span class="mode">도보</span><span>${ARR.w}</span></div>
+  <div class="mvr"><span class="mode bus">대중교통</span><span>${ARR.t}</span></div>
+  <a class="btn ghost rbtn" href="${rt(ARR.r[0],ARR.r[1])}" target="_blank" rel="noopener">혜화역 → 페르시안궁전 길찾기</a></div>`+S.map(s=>`
+ <article class="stop"><div class="time">${s.t}<small>${s.d}</small></div><div>
+  <h3>${s.n}</h3>${s.tags.map(x=>`<span class="tag">${x}</span>`).join('')}
+  ${s.li?`<ul>${s.li.map(x=>`<li>${x}</li>`).join('')}</ul>`:''}
+  ${s.opts?`<div class="opts">${s.opts.map(o=>`<div class="opt"><b>${o[0]}</b><div class="small">${o[1]}</div>${L(o[2],o[3])}</div>`).join('')}</div>`:''}
+  ${s.q?L(s.q,s.info):''}
+  ${s.extra?s.extra.map(x=>`<div class="sub"><b>${x[0]}</b>${L(x[1])}</div>`).join(''):''}
+ </div></article>${s.mv?MV(s.mv):''}`).join('');
+
+document.getElementById('stops').insertAdjacentHTML('beforeend',`<div class="move"><div class="mvh">집에 가는 길</div>
+  <div class="mvr"><span class="mode">도보</span><span>${HOME.w}</span></div>
+  <div class="mvr"><span class="mode bus">대중교통</span><span>${HOME.t}</span></div></div>`);
+const svg=document.getElementById('map');
+const P=[['페르시안궁전',.10,.30],['창경궁·대온실',.30,.72],['대학로 카페',.50,.32],['낙산공원',.70,.22],['백제정육점',.90,.74]];
+const draw=()=>{const W=svg.clientWidth,H=svg.clientHeight,sm=W<520;
+ const pts=P.map(p=>[p[1]*W,p[2]*H]);
+ const d=pts.map((p,i)=>(i?'L':'M')+p[0].toFixed(1)+' '+p[1].toFixed(1)).join(' ');
+ svg.innerHTML=`<path d="${d}" fill="none" stroke="var(--line)" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+ <path d="${d}" fill="none" stroke="var(--red)" stroke-width="3" stroke-dasharray="6 7" stroke-linecap="round"/>`+
+ pts.map((p,i)=>{const up=P[i][2]>.5;return `<circle cx="${p[0]}" cy="${p[1]}" r="11" fill="${i==4?'var(--red)':'var(--pine)'}" stroke="var(--bg)" stroke-width="3"/>
+ <text x="${p[0]}" y="${p[1]+4}" text-anchor="middle" font-size="11" fill="#fff" font-family="Black Han Sans">${i+1}</text>
+ <text x="${p[0]}" y="${up?p[1]+30:p[1]-20}" text-anchor="middle" font-size="${sm?12:14}" fill="var(--ink)">${sm?P[i][0].split('·')[0]:P[i][0]}</text>`}).join('');};
+const ro=new ResizeObserver(draw);ro.observe(svg);
+}
+</script>
+</body>
+</html>
